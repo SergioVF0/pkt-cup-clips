@@ -1,7 +1,6 @@
 export interface Clip {
   id: string;
   title: string;
-  views?: number;
   duration?: string;
   url?: string;
 }

@@ -2,9 +2,8 @@ import { Clip } from '../types';
 
 export const clips: Clip[] = [
   {
-    id: 'EjemploClipID',
-    title: 'IlloJuan se cae de la silla',
-    views: 50000
+    id: 'SillyShyGalagoTBTacoRight-bUn2pB78FE5ongek',
+    title: 'pillada',
+    url: 'https://www.twitch.tv/sergiofferra/clip/SillyShyGalagoTBTacoRight-bUn2pB78FE5ongek'
   },
-  // Aquí irás añadiendo más clips
 ];

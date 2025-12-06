@@ -62,11 +62,9 @@ export default async function ParticipantPage({ params }: PageProps) {
               rounded-none 
               px-6 py-6 
 
-              /* ANIMACIÓN: Escalado en todas direcciones */
               transition-all duration-300 
               hover:scale-105
               
-              /* AQUÍ ESTÁ EL ARREGLO: Usamos ! para forzar los colores */
               hover:bg-primary
               hover:text-white 
               
@@ -75,7 +73,7 @@ export default async function ParticipantPage({ params }: PageProps) {
           >
             {/* También forzamos el color del icono para asegurar */}
             <ArrowLeft className="mr-2 h-4 w-4 group-hover:text-white" />
-            <span className="group-hover:text-white">BACK TO SELECT</span>
+            <span className="group-hover:text-white">Volver al menú</span>
           </Button>
         </Link>
       </div>
@@ -114,7 +112,7 @@ export default async function ParticipantPage({ params }: PageProps) {
           <div className="bg-gray-900 border-2 border-gray-800 p-4 rounded-none">
             <h3 className="font-pixel text-xs text-gray-500 mb-3 border-b border-gray-800 pb-2">STATS</h3>
             <div className="flex justify-between items-center mb-2">
-              <span className="text-sm font-mono text-gray-400">CLIPS FOUND</span>
+              <span className="text-sm font-mono text-gray-400">CLIPS ENCONTRADOS</span>
               <Badge variant="outline" className="text-primary border-primary font-mono rounded-none">
                 {p.clips.length}
               </Badge>
@@ -129,7 +127,7 @@ export default async function ParticipantPage({ params }: PageProps) {
           {p.clips.length === 0 ? (
             <div className="flex flex-col items-center justify-center py-20 border-2 border-dashed border-gray-800 bg-gray-900/50">
               <div className="text-6xl mb-4 opacity-20">📼</div>
-              <p className="font-pixel text-sm text-gray-500 mb-2">NO DATA FOUND</p>
+              <p className="font-pixel text-sm text-gray-500 mb-2">NO SE HA ENCONTRADO CONTENIDO</p>
               <p className="font-mono text-xs text-gray-600">Este entrenador aún no tiene clips registrados.</p>
             </div>
           ) : (
@@ -139,9 +137,21 @@ export default async function ParticipantPage({ params }: PageProps) {
                 <div key={clip.id} className="space-y-2">
                   <TwitchClip clipId={clip.id} />
                   <div className="px-1">
-                    <h4 className="font-bold text-sm truncate text-gray-200" title={clip.title}>
-                      {clip.title}
-                    </h4>
+                    {clip.url ? (
+                      <a 
+                        href={clip.url}
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="font-bold text-sm truncate text-primary hover:underline hover:text-white transition-colors cursor-pointer block"
+                        title="Ver en Twitch"
+                      >
+                        🔗 {clip.title}
+                      </a>
+                    ) : (
+                      <h4 className="font-bold text-sm truncate text-gray-200" title={clip.title}>
+                        {clip.title}
+                      </h4>
+                    )}
                   </div>
                 </div>
               ))}
