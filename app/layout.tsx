@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Press_Start_2P, Inter } from "next/font/google";
 import "./globals.css";
+import { Heart } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 
 const pressStart = Press_Start_2P({ 
   weight: "400", 
@@ -23,14 +25,37 @@ export default function RootLayout({
   return (
     <html lang="es" className="dark">
       <body className={`${inter.variable} ${pressStart.variable} bg-[#0f0f13] antialiased flex flex-col min-h-screen`}>
-        {/* El children (contenido principal) debe crecer para empujar el footer */}
         <div className="flex-grow">
           {children}
         </div>
 
-        {/* --- FOOTER NUEVO --- */}
         <footer className="border-t-4 border-gray-800 bg-black py-8 mt-12">
           <div className="max-w-7xl mx-auto px-4 text-center space-y-4">
+            
+            <div className="flex justify-center pb-4">
+              <a 
+                href="https://ko-fi.com/sergiovf0" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="
+                  group flex items-center gap-2 
+                  
+                  /* ESTILO CLARO: Fondo blanco, texto negro */
+                  bg-white text-black border-2 border-white
+                  
+                  px-4 py-2 
+                  font-pixel text-[10px] md:text-xs 
+                  transition-all duration-200 
+                  
+                  hover:bg-primary hover:border-primary hover:-translate-y-1 hover:shadow-[0_4px_0_rgba(100,100,100,0.5)]
+                  cursor-pointer
+                "
+              >
+                <Heart size={14} className="text-red-600 animate-pulse" />
+                <span className="font-bold">Cafecito</span>
+              </a>
+            </div>
+
             <p className="font-pixel text-[10px] md:text-xs text-gray-500 uppercase tracking-widest">
               Pokémon Twitch Cup 4 Fan Site
             </p>
@@ -39,6 +64,7 @@ export default function RootLayout({
             </p>
           </div>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
