@@ -1,0 +1,21 @@
+// prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  // Usamos los nombres que Vercel descarga por defecto
+  url       = env("POSTGRES_PRISMA_URL")
+  directUrl = env("POSTGRES_URL_NON_POOLING")
+}
+
+model Clip {
+  id            String   @id @default(cuid())
+  twitchId      String
+  title         String
+  url           String
+  participantId String
+  createdAt     DateTime @default(now())
+}
