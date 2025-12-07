@@ -270,6 +270,7 @@ export const participants: Participant[] = [
     clips: sh4rinClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636995803?t=00h29m00s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637809293?t=00h51m26s' },
     ] 
   },
   { 
