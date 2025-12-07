@@ -164,6 +164,7 @@ export const participants: Participant[] = [
     clips: abbyClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637810508?t=01h37m46s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637929118?t=00h19m35s' },
     ] 
   },
   { 
