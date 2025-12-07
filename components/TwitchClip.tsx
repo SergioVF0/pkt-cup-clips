@@ -16,7 +16,7 @@ export default function TwitchClip({ clipId }: TwitchClipProps) {
   // Un truco mejor: Twitch Embed usa la imagen como poster automáticamente si no hacemos autoplay,
   // pero para control total manual hacemos esto:
   
-  const embedUrl = `https://clips.twitch.tv/embed?clip=${clipId}&parent=localhost&parent=pkt-cup.com&autoplay=true`;
+  const embedUrl = `https://clips.twitch.tv/embed?clip=${clipId}&parent=localhost&parent=pkt-cup.com&parent=pkm-tc-clips.com&autoplay=true`;
 
   if (isPlaying) {
     return (
