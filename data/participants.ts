@@ -344,7 +344,10 @@ export const participants: Participant[] = [
     partner: null, 
     avatarUrl: '/images/trainers/cristinini.webp', 
     themeColor: '#ec4899', 
-    clips: cristininiClips 
+    clips: cristininiClips,
+    vods: [
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/sekiam/clip/OptimisticScrumptiousNikudonPeoplesChamp-1Hqtmv2blWfEdvW3'}
+    ]
   },
   { 
     id: 'peereira-pokealex', 
