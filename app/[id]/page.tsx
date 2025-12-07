@@ -62,6 +62,7 @@ export default async function ParticipantPage({ params }: PageProps) {
       id: c.twitchId, // Importante: usamos el ID de Twitch para el player
       title: c.title,
       url: c.url,
+      thumbnail: c.thumbnail, // <--- AÑADE ESTO
       views: 0
     })),
     // Clips Locales
@@ -138,8 +139,7 @@ export default async function ParticipantPage({ params }: PageProps) {
                 <div key={`${clip.id}-${index}`} className="space-y-2 group">
                   
                   {/* REPRODUCTOR */}
-                  <TwitchClip clipId={clip.id} />
-                  
+                  <TwitchClip clipId={clip.id} thumbnail={clip.thumbnail} />                  
                   {/* BARRA DE TÍTULO + BOTÓN BORRAR */}
                   <div className="px-1 flex justify-between items-start gap-3">
                     

@@ -2,15 +2,16 @@
 
 import { prisma } from '@/lib/prisma'
 import { revalidatePath } from 'next/cache'
+import { getTwitchClipData } from '@/lib/twitch'
 
-// --- FUNCIÓN 1: AÑADIR CLIP (Con seguridad + Anti-Duplicados) ---
+// --- AÑADIR CLIP ---
 export async function addClip(formData: FormData) {
   const url = formData.get('url') as string
-  const title = formData.get('title') as string
+  const userTitle = formData.get('title') as string // Título del usuario
   const participantId = formData.get('participantId') as string
   const password = formData.get('password') as string
 
-  // 1. SEGURIDAD: COMUNIDAD O ADMIN
+  // 1. SEGURIDAD
   const isCommunity = password === process.env.COMMUNITY_PASSWORD;
   const isAdmin = password === process.env.ADMIN_PASSWORD;
 
@@ -18,38 +19,35 @@ export async function addClip(formData: FormData) {
     return { success: false, message: 'CONTRASEÑA INCORRECTA' }
   }
 
-  if (!url || !title || !participantId) {
+  if (!url || !userTitle || !participantId) {
     return { success: false, message: 'FALTAN DATOS' }
   }
-
-  // 2. PARSEO ROBUSTO DE URL (Soporta todos los formatos)
+  // 2. PARSEO URL
   let twitchId = ''
   try {
       twitchId = url.split('/clip/')[1].split('?')[0].split('&')[0]
-    
   } catch (e) {
     return { success: false, message: 'URL DE TWITCH NO VÁLIDA' }
   }
 
-  // 3. ANTI-DUPLICADOS (La magia nueva)
-  // Preguntamos a la BD si este ID ya existe
-  const existingClip = await prisma.clip.findFirst({
-    where: {
-      twitchId: twitchId
-    }
-  })
+  // 3. ANTI-DUPLICADOS
+  const existing = await prisma.clip.findFirst({ where: { twitchId } })
+  if (existing) return { success: false, message: '¡ESTE CLIP YA EXISTE!' }
 
-  if (existingClip) {
-    return { success: false, message: '¡ESTE CLIP YA ESTÁ SUBIDO! Es posible que salga en otro POV' }
+  // 4. CONSULTAR TWITCH (Validar y Foto)
+  const twitchData = await getTwitchClipData(twitchId);
+  if (!twitchData) {
+    return { success: false, message: 'CLIP NO ENCONTRADO EN TWITCH' }
   }
 
-  // 4. GUARDAR EN BASE DE DATOS
+  // 5. GUARDAR
   try {
     await prisma.clip.create({
       data: {
         twitchId: twitchId,
-        title: title,
-        url: url,
+        title: userTitle, // Mantenemos tu título
+        url: twitchData.url,     
+        thumbnail: twitchData.thumbnail_url, // Foto HD
         participantId: participantId
       }
     })
@@ -57,33 +55,20 @@ export async function addClip(formData: FormData) {
     return { success: false, message: 'ERROR AL GUARDAR EN BD' }
   }
 
-  // Refrescamos la página del participante
   revalidatePath(`/${participantId}`)
-  
   return { success: true }
 }
 
-// --- FUNCIÓN 2: BORRAR CLIP (Solo Admin) ---
+// --- BORRAR CLIP ---
 export async function deleteClip(clipId: string, password: string) {
-  // 1. SEGURIDAD: SOLO ADMIN
   if (password !== process.env.ADMIN_PASSWORD) {
     return { success: false, message: 'ACCESO DENEGADO: SOLO ADMIN' }
   }
-
   try {
-    // 2. BORRAR DE LA BASE DE DATOS
-    await prisma.clip.deleteMany({
-      where: {
-        twitchId: clipId
-      }
-    })
-    
-    // 3. REFRESCAR TODO (Para que desaparezca de la home también)
+    await prisma.clip.deleteMany({ where: { twitchId: clipId } })
     revalidatePath('/') 
     return { success: true }
-    
   } catch (error) {
-    console.error(error)
     return { success: false, message: 'ERROR AL BORRAR' }
   }
 }

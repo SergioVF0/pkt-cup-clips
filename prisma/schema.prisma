@@ -16,6 +16,7 @@ model Clip {
   twitchId      String
   title         String
   url           String
+  thumbnail     String?
   participantId String
   createdAt     DateTime @default(now())
 }

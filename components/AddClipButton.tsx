@@ -71,7 +71,7 @@ export default function AddClipButton({ participantId }: { participantId: string
 
         <div>
           <label className="text-[10px] font-mono text-primary flex items-center gap-1">
-            <Lock size={10} /> CONTRASEÑA (Solo pueden añadir los mods de los canales)
+            <Lock size={10} /> CONTRASEÑA (Solo pueden añadir los mods/editores de los canales)
           </label>
           <Input 
             name="password" 
