@@ -12,19 +12,26 @@ interface ClipCount {
 }
 
 export default async function Home() {
-  
-  // 1. CONSULTA BD (Igual que antes)
-// 2. USAMOS EL TIPO CORRECTO
   let dbCounts: ClipCount[] = [];
-
-  const result = await prisma.clip.groupBy({
+  
+ try {
+    const result = await prisma.clip.groupBy({
       by: ['participantId'],
       _count: {
         _all: true,
       },
     });
 
-  dbCounts = result as ClipCount[];
+    // --- AQUÍ ESTÁ EL CHIVATO ---
+    // Esto imprimirá en la consola de Vercel (Logs) lo que realmente hay en la BD
+    console.log("--> CONTEO REAL DE LA BASE DE DATOS:", JSON.stringify(result, null, 2));
+
+    dbCounts = result as unknown as ClipCount[];
+
+  } catch (e) {
+    console.error("--> ERROR DE CONEXIÓN BD:", e);
+    // Si falla, dbCounts se queda vacío [] y la web sigue funcionando (solo con clips locales)
+  }
 
   // 2. PREPARAR DATOS PARA EL CLIENTE
   // Creamos un array limpio con solo lo necesario para pintar y filtrar
