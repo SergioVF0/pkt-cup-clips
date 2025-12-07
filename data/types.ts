@@ -1,3 +1,8 @@
+export interface VodLink {
+  title: string;
+  url: string;
+}
+
 export interface Clip {
   id: string;
   title: string;
@@ -13,4 +18,5 @@ export interface Participant {
   avatarUrl: string;
   themeColor: string;
   clips: Clip[];
+  vods?: VodLink[];
 }

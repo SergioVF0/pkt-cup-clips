@@ -32,6 +32,14 @@ import { clips as sergioClips } from './clips/sergio';
 import { clips as th3antonioClips } from './clips/th3antonio';
 import { clips as cristininiClips } from './clips/cristinini';
 import { clips as peereiraClips } from './clips/peereira';
+// data/constants.ts
+
+export const VOD_MOMENTS = {
+  BOX: 'Apertura de caja',
+  SELECTION: 'Reacción a selección de personajes',
+  STARTER: 'Starter',
+  FIRST_DEATH: 'Primera muerte',
+} as const;
 
 export const participants: Participant[] = [
   { 
@@ -40,7 +48,10 @@ export const participants: Participant[] = [
     partner: 'Knekro', 
     avatarUrl: '/images/trainers/illojuan-knekro.webp', 
     themeColor: '#ef4444', 
-    clips: illojuanClips 
+    clips: illojuanClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637822094?t=00h34m02s' },
+    ]
   },
   { 
     id: 'barbe-xamork', 
@@ -48,7 +59,10 @@ export const participants: Participant[] = [
     partner: 'Xamork', 
     avatarUrl: '/images/trainers/barbe.webp', 
     themeColor: '#3b82f6', 
-    clips: barbeClips 
+    clips: barbeClips ,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636834631?t=00h26m19s' },
+    ]
   },
   { 
     id: 'ibai-sekiam', 
@@ -56,7 +70,7 @@ export const participants: Participant[] = [
     partner: 'Sekiam', 
     avatarUrl: '/images/trainers/ibai.webp', 
     themeColor: '#a855f7', 
-    clips: ibaiClips 
+    clips: ibaiClips
   },
   { 
     id: 'zeling-capitan', 
@@ -72,7 +86,10 @@ export const participants: Participant[] = [
     partner: 'FrigoAdri', 
     avatarUrl: '/images/trainers/elbokeron.webp', 
     themeColor: '#f59e0b', 
-    clips: elbokeronClips 
+    clips: elbokeronClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637656422?t=00h48m48s' },
+    ] 
   },
   { 
     id: 'folagor', 
@@ -80,7 +97,10 @@ export const participants: Participant[] = [
     partner: null, 
     avatarUrl: '/images/trainers/folagor.webp', 
     themeColor: '#10b981', 
-    clips: folagorClips 
+    clips: folagorClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637811191?t=1h36m47s' },
+    ] 
   },
   { 
     id: 'guanyar-kurbito', 
@@ -112,7 +132,10 @@ export const participants: Participant[] = [
     partner: 'Vitu', 
     avatarUrl: '/images/trainers/papigavi.webp', 
     themeColor: '#ef4444', 
-    clips: papigaviClips 
+    clips: papigaviClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637774355?t=00h18m08s' },
+    ] 
   },
   { 
     id: 'silithur', 
@@ -120,7 +143,10 @@ export const participants: Participant[] = [
     partner: null, 
     avatarUrl: '/images/trainers/silithur.webp', 
     themeColor: '#14b8a6', 
-    clips: silithurClips 
+    clips: silithurClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637096984?t=00h28m10s' },
+    ] 
   },
   { 
     id: 'abby-oscarbrock', 
@@ -128,7 +154,10 @@ export const participants: Participant[] = [
     partner: 'OscarBrock', 
     avatarUrl: '/images/trainers/abby.webp', 
     themeColor: '#db2777', 
-    clips: abbyClips 
+    clips: abbyClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637810508?t=01h37m46s' },
+    ] 
   },
   { 
     id: 'ander-torviv', 
@@ -152,7 +181,10 @@ export const participants: Participant[] = [
     partner: 'Trosko', 
     avatarUrl: '/images/trainers/skain.webp', 
     themeColor: '#84cc16', 
-    clips: skainClips 
+    clips: skainClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636778583?t=00h18m35s' },
+    ] 
   },
   { 
     id: 'felipez-brii', 
@@ -160,7 +192,10 @@ export const participants: Participant[] = [
     partner: 'Brii', 
     avatarUrl: '/images/trainers/felipez.webp', 
     themeColor: '#f97316', 
-    clips: felipezClips 
+    clips: felipezClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637000922?t=0h10m14s' },
+    ] 
   },
   { 
     id: 'paracetamor-koffing', 
@@ -176,7 +211,10 @@ export const participants: Participant[] = [
     partner: 'EricLostie', 
     avatarUrl: '/images/trainers/axozer.webp', 
     themeColor: '#ef4444', 
-    clips: axozerClips 
+    clips: axozerClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637890161?t=00h16m29s' },
+    ] 
   },
   { 
     id: 'baity-jorge', 
@@ -184,7 +222,10 @@ export const participants: Participant[] = [
     partner: 'Jorge Jurado', 
     avatarUrl: '/images/trainers/baity.webp', 
     themeColor: '#3b82f6', 
-    clips: baityClips 
+    clips: baityClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637067645?t=00h37m44s' },
+    ] 
   },
   { 
     id: 'suzyroxx-carlengues', 
@@ -192,7 +233,10 @@ export const participants: Participant[] = [
     partner: 'Carlengues', 
     avatarUrl: '/images/trainers/suzyroxx.webp', 
     themeColor: '#ec4899', 
-    clips: suzyroxxClips 
+    clips: suzyroxxClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636872274?t=00h29m' },
+    ] 
   },
   { 
     id: 'daz', 
@@ -200,7 +244,10 @@ export const participants: Participant[] = [
     partner: null, 
     avatarUrl: '/images/trainers/daz.webp', 
     themeColor: '#64748b', 
-    clips: dazClips 
+    clips: dazClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://x.com/Dazrbn/status/1997312401935335700' },
+    ] 
   },
   { 
     id: 'sh4rin-riopaser', 
@@ -208,7 +255,10 @@ export const participants: Participant[] = [
     partner: 'Riopaser', 
     avatarUrl: '/images/trainers/sharin.webp', 
     themeColor: '#eab308', 
-    clips: sh4rinClips 
+    clips: sh4rinClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636995803?t=00h29m00s' },
+    ] 
   },
   { 
     id: 'sugussusana-mrgolden', 
@@ -216,7 +266,10 @@ export const participants: Participant[] = [
     partner: 'MrGolden', 
     avatarUrl: '/images/trainers/sugussusana.webp', 
     themeColor: '#fbbf24', 
-    clips: sugussusanaClips 
+    clips: sugussusanaClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636749383?t=00h30m43s' },
+    ] 
   },
   { 
     id: 'karchez-pokeraf', 
@@ -224,7 +277,10 @@ export const participants: Participant[] = [
     partner: 'PokeRaf', 
     avatarUrl: '/images/trainers/karchez.webp', 
     themeColor: '#dc2626', 
-    clips: karchezClips 
+    clips: karchezClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637715888?t=2h33m50s' },
+    ] 
   },
   { 
     id: 'xokas', 
@@ -240,7 +296,10 @@ export const participants: Participant[] = [
     partner: 'Alainboss', 
     avatarUrl: '/images/trainers/rodenasink.webp', 
     themeColor: '#be185d', 
-    clips: martaClips 
+    clips: martaClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637651674?t=00h27m' },
+    ] 
   },
   { 
     id: 'sergio-antoniored', 
@@ -256,7 +315,10 @@ export const participants: Participant[] = [
     partner: 'Yosu', 
     avatarUrl: '/images/trainers/TheAntonio.webp', 
     themeColor: '#6366f1', 
-    clips: th3antonioClips 
+    clips: th3antonioClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636749986?t=06h12m26s' },
+    ] 
   },
   { 
     id: 'cristinini', 
@@ -272,6 +334,9 @@ export const participants: Participant[] = [
     partner: 'PokeAlex', 
     avatarUrl: '/images/trainers/pereira.webp', 
     themeColor: '#22c55e', 
-    clips: peereiraClips 
+    clips: peereiraClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637809709?t=51m30s' },
+    ] 
   },
 ];
