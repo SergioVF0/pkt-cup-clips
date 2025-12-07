@@ -53,6 +53,7 @@ export const participants: Participant[] = [
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637822094?t=00h34m02s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637822094?t=1h51m' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/videos/2637808509?t=4h32m20s' },
     ]
   },
   { 
