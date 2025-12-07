@@ -47,7 +47,30 @@ export default function ParticipantGrid({ initialData }: { initialData: Particip
           />
         </div>
       </div>
+      
+      {/* Solo aparece si no estás buscando nada, para no molestar */}
+      {searchTerm === '' && (
+        <div className="flex justify-center mb-12 -mt-2 relative z-10">
+          <Link href="/giravoltorb" className="group relative inline-block cursor-pointer">
+            
+            {/* Tooltip Pixelado */}
+            <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 text-[10px] font-pixel text-primary bg-black border border-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none select-none">
+              ¿UNA PARTIDITA?
+            </span>
 
+            {/* Voltorb Animado */}
+            <div className="relative w-10 h-10 md:w-12 md:h-12 transition-all duration-300 group-hover:-rotate-12 group-hover:scale-110 drop-shadow-[0_0_0px_rgba(255,204,0,0)] group-hover:drop-shadow-[0_0_8px_rgba(255,204,0,0.8)] animate-bounce">
+              <Image
+                src="/images/voltorbv2.png"
+                alt="Jugar Giravoltorb"
+                fill
+                className="object-contain"
+                // style={{ imageRendering: 'pixelated' }} // Descomenta si la imagen es pixel art puro
+              />
+            </div>
+          </Link>
+        </div>
+      )}
       {/* --- GRID DE RESULTADOS --- */}
       {filteredParticipants.length === 0 ? (
         <div className="text-center text-gray-600 font-pixel text-xs py-20">
