@@ -51,6 +51,7 @@ export const participants: Participant[] = [
     clips: illojuanClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637822094?t=00h34m02s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637822094?t=1h51m' },
     ]
   },
   { 
@@ -62,6 +63,7 @@ export const participants: Participant[] = [
     clips: barbeClips ,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636834631?t=00h26m19s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637669010?t=01h09m12s' },
     ]
   },
   { 
@@ -89,6 +91,7 @@ export const participants: Participant[] = [
     clips: elbokeronClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637656422?t=00h48m48s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637656422?t=02h09m18s' },
     ] 
   },
   { 
@@ -100,6 +103,7 @@ export const participants: Participant[] = [
     clips: folagorClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637811191?t=1h36m47s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637811191?t=2h52m15s' },
     ] 
   },
   { 
@@ -135,6 +139,7 @@ export const participants: Participant[] = [
     clips: papigaviClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637774355?t=00h18m08s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637774355?t=00h49m37s' },
     ] 
   },
   { 
@@ -184,6 +189,7 @@ export const participants: Participant[] = [
     clips: skainClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636778583?t=00h18m35s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637654952?t=01h40m47s' },
     ] 
   },
   { 
@@ -195,6 +201,7 @@ export const participants: Participant[] = [
     clips: felipezClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637000922?t=0h10m14s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637667392?t=1h34m21s' },
     ] 
   },
   { 
@@ -214,6 +221,7 @@ export const participants: Participant[] = [
     clips: axozerClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637890161?t=00h16m29s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637890161?t=01h26m39s' },
     ] 
   },
   { 
@@ -225,6 +233,7 @@ export const participants: Participant[] = [
     clips: baityClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637067645?t=00h37m44s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637828111?t=01h06m03s' },
     ] 
   },
   { 
@@ -236,6 +245,7 @@ export const participants: Participant[] = [
     clips: suzyroxxClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636872274?t=00h29m' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637774761?t=01h41m20s' },
     ] 
   },
   { 
@@ -247,6 +257,7 @@ export const participants: Participant[] = [
     clips: dazClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://x.com/Dazrbn/status/1997312401935335700' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637669599?t=01h30m20s' },
     ] 
   },
   { 
@@ -269,6 +280,7 @@ export const participants: Participant[] = [
     clips: sugussusanaClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636749383?t=00h30m43s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637664036?t=02h07m33s' },
     ] 
   },
   { 
@@ -280,6 +292,7 @@ export const participants: Participant[] = [
     clips: karchezClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637715888?t=2h33m50s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637715888?t=3h23m38s' },
     ] 
   },
   { 
@@ -299,6 +312,7 @@ export const participants: Participant[] = [
     clips: martaClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637651674?t=00h27m' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637651674?t=2h1m30s' },
     ] 
   },
   { 
@@ -318,6 +332,7 @@ export const participants: Participant[] = [
     clips: th3antonioClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636749986?t=06h12m26s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637705077?t=00h46m18s' },
     ] 
   },
   { 
@@ -337,6 +352,7 @@ export const participants: Participant[] = [
     clips: peereiraClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637809709?t=51m30s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637809709?t=1h16m47s' },
     ] 
   },
 ];
