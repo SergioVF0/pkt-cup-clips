@@ -55,7 +55,7 @@ export default function ParticipantGrid({ initialData }: { initialData: Particip
             
             {/* Tooltip Pixelado */}
             <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 text-[10px] font-pixel text-primary bg-black border border-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none select-none">
-              ¿UNA PARTIDITA?
+              Tu fuente de entretenimiento mientras ves shiny hunting
             </span>
 
             {/* Voltorb Animado */}
@@ -115,7 +115,7 @@ export default function ParticipantGrid({ initialData }: { initialData: Particip
                       {p.name}
                     </span>
                     
-                    <div className={`flex items-center gap-1.5 font-mono text-xs ${p.totalClips > 0 ? 'text-primary' : 'text-gray-600'} group-hover:text-black group-hover:bg-primary px-1.5 py-0.5 rounded-sm transition-colors`}>
+                    <div className={`flex items-center gap-1.5 font-mono text-xs ${p.totalClips > 0 ? 'text-primary' : 'text-gray-600'} px-1.5 py-0.5 rounded-sm transition-colors`}>
                       <Video size={14} />
                       <span className="font-bold">{p.totalClips}</span>
                     </div>
