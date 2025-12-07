@@ -39,6 +39,7 @@ export const VOD_MOMENTS = {
   SELECTION: 'Reacción a selección de personajes',
   STARTER: 'Starter',
   FIRST_DEATH: 'Primera muerte',
+  SHINY: 'Primer shini',
 } as const;
 
 export const participants: Participant[] = [
@@ -333,6 +334,7 @@ export const participants: Participant[] = [
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636749986?t=06h12m26s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637705077?t=00h46m18s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/th3antonio/clip/LittleTardyOpossumTakeNRG-rjZ6VGkmg9e9x4En?filter=clips&range=24hr&sort=time' },
     ] 
   },
   { 
