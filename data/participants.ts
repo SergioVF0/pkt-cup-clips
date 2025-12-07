@@ -153,6 +153,7 @@ export const participants: Participant[] = [
     clips: silithurClips,
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637096984?t=00h28m10s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637983228?t=00h52m30s' },
     ] 
   },
   { 
