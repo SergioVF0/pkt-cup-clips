@@ -3,6 +3,7 @@ export interface Clip {
   title: string;
   duration?: string;
   url?: string;
+  thumbnail?: string | null; // <--- AÑADE ESTA LÍNEA
 }
 
 export interface Participant {
