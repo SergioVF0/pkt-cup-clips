@@ -174,7 +174,11 @@ export const participants: Participant[] = [
     partner: 'Torviv', 
     avatarUrl: '/images/trainers/ander.webp', 
     themeColor: '#06b6d4', 
-    clips: anderClips 
+    clips: anderClips ,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638116303?t=00h5m30s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637929118?t=00h57m30s' },
+    ] 
   },
   { 
     id: 'maylen-kera', 
