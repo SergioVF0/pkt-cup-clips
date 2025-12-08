@@ -122,7 +122,10 @@ export const participants: Participant[] = [
     partner: null, 
     avatarUrl: '/images/trainers/reven.webp', 
     themeColor: '#8b5cf6', 
-    clips: revenClips 
+    clips: revenClips,
+    vods: [
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638514689?t=1h02m50s' },
+    ]  
   },
   { 
     id: 'pandarina-scept', 
@@ -353,6 +356,7 @@ export const participants: Participant[] = [
     themeColor: '#ec4899', 
     clips: cristininiClips,
     vods: [
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637940686?t=01h34m37s'},
       { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/sekiam/clip/OptimisticScrumptiousNikudonPeoplesChamp-1Hqtmv2blWfEdvW3'}
     ]
   },
