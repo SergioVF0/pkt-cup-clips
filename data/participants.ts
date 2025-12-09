@@ -40,6 +40,9 @@ export const VOD_MOMENTS = {
   STARTER: 'Starter',
   FIRST_DEATH: 'Primera muerte',
   SHINY: 'Primer shini',
+  SHINY2: 'Segundo shini',
+  SHINY3: 'Tercer shini',
+  SHINY4: 'Cuarto shini',
 } as const;
 
 export const participants: Participant[] = [
@@ -74,7 +77,11 @@ export const participants: Participant[] = [
     partner: 'Sekiam', 
     avatarUrl: '/images/trainers/ibai.webp', 
     themeColor: '#a855f7', 
-    clips: ibaiClips
+    clips: ibaiClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638814251?t=00h28m27s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638814251?t=01h26m20s' },
+    ]
   },
   { 
     id: 'zeling-capitan', 
@@ -82,7 +89,11 @@ export const participants: Participant[] = [
     partner: 'Capitán Pokémon', 
     avatarUrl: '/images/trainers/zeling.webp', 
     themeColor: '#ec4899', 
-    clips: zelingClips 
+    clips: zelingClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638510581?t=00h24m57s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638510581?t=01h27m15s' },
+    ]
   },
   { 
     id: 'elbokeron-frigoadri', 
@@ -104,8 +115,9 @@ export const participants: Participant[] = [
     themeColor: '#10b981', 
     clips: folagorClips,
     vods: [
-      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637811191?t=1h36m47s' },
-      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637811191?t=2h52m15s' },
+      { title: VOD_MOMENTS.BOX, url: 'https://www.youtube.com/live/lHIEpisLZCU?t=2860' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.youtube.com/live/lHIEpisLZCU?t=7190' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://clips.twitch.tv/AmorphousSoftKathyOSsloth-UXLJF8otNMv-0msz' },
     ] 
   },
   { 
@@ -124,6 +136,7 @@ export const participants: Participant[] = [
     themeColor: '#8b5cf6', 
     clips: revenClips,
     vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638514689?t=00h06m25s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638514689?t=1h02m50s' },
     ]  
   },
@@ -133,7 +146,13 @@ export const participants: Participant[] = [
     partner: 'Scept', 
     avatarUrl: '/images/trainers/pandarina.webp', 
     themeColor: '#f472b6', 
-    clips: pandarinaClips 
+    clips: pandarinaClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638696897?t=23m15s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638696897?t=2h9m50s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/pandarina/clip/SneakyHotClintmullinsFloof-IF0vkrjnQX6FgYux' },
+      { title: VOD_MOMENTS.SHINY2, url: 'https://www.twitch.tv/pandarina/clip/PlausibleSwissVampireCorgiDerp-fSvYfjzIaDCtJvfp' },
+    ]  
   },
   { 
     id: 'papigavi-vitu', 
@@ -157,6 +176,7 @@ export const participants: Participant[] = [
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637096984?t=00h28m10s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637983228?t=00h52m30s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/silithur/clip/AliveHonorableMetalSuperVinlin-MN-zpoVcZfF_ZpmJ' },
     ] 
   },
   { 
@@ -189,7 +209,11 @@ export const participants: Participant[] = [
     partner: 'Kera', 
     avatarUrl: '/images/trainers/maylen.webp', 
     themeColor: '#d946ef', 
-    clips: maylenClips 
+    clips: maylenClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2639407938?t=00h18m27s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2639407938?t=%2001h55m30s' },
+    ] 
   },
   { 
     id: 'skain-trosko', 
@@ -201,6 +225,8 @@ export const participants: Participant[] = [
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636778583?t=00h18m35s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637654952?t=01h40m47s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/skain/clip/FairEsteemedTeaHeyGuys-7kmtlEIlD2D5JBso' },
+      { title: VOD_MOMENTS.SHINY2, url: 'https://www.twitch.tv/skain/clip/BusyCrazyToadTBCheesePull-3wNoU4J7hXQCRPmb' },
     ] 
   },
   { 
@@ -221,7 +247,11 @@ export const participants: Participant[] = [
     partner: 'Koffing Sonriente', 
     avatarUrl: '/images/trainers/paracetamor.webp', 
     themeColor: '#a855f7', 
-    clips: paracetamorClips 
+    clips: paracetamorClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638626128?t=00h21m00s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638626128?t=00h59m20s' },
+    ] 
   },
   { 
     id: 'axozer-ericlostie', 
@@ -245,6 +275,8 @@ export const participants: Participant[] = [
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2637067645?t=00h37m44s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637828111?t=01h06m03s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/baitybait/clip/SavageHeadstrongScorpionTebowing-37CpKLibWK97N04G' },
+      { title: VOD_MOMENTS.SHINY2, url: 'https://www.twitch.tv/baitybait/clip/BlatantHelpfulTardigradeJKanStyle-vi0dox2aczxAQMm-' },
     ] 
   },
   { 
@@ -269,6 +301,7 @@ export const participants: Participant[] = [
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://x.com/Dazrbn/status/1997312401935335700' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637669599?t=01h30m20s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/dazrbn/clip/ObservantYummyLegGingerPower-ty2JN79Zn9ccza_R' },
     ] 
   },
   { 
@@ -293,6 +326,7 @@ export const participants: Participant[] = [
     vods: [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636749383?t=00h30m43s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637664036?t=02h07m33s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/sugussusana/clip/IgnorantClearAlbatrossTBCheesePull-6ty9vb8aGmkhf4L_?filter=clips&range=7d&sort=time' },
     ] 
   },
   { 
@@ -313,7 +347,11 @@ export const participants: Participant[] = [
     partner: null, 
     avatarUrl: '/images/trainers/elxokas.webp', 
     themeColor: '#1e293b', 
-    clips: xokasClips 
+    clips: xokasClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638671414?t=00h17m51s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638671414?t=01h59m03s' },
+    ]  
   },
   { 
     id: 'marta-alainboss', 
@@ -333,7 +371,12 @@ export const participants: Participant[] = [
     partner: 'AntonioRed', 
     avatarUrl: '/images/trainers/sergio-ferra.webp', 
     themeColor: '#0ea5e9', 
-    clips: sergioClips 
+    clips: sergioClips,
+    vods: [
+      { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2638545455?t=00h15m01s' },
+      { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2638545455?t=01h05m32s' },
+      { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/sergiofferra/clip/EntertainingCallousBulgogiItsBoshyTime-QWvyHZ_nf2ssjTCP' },
+    ]  
   },
   { 
     id: 'th3antonio-yosu', 
@@ -346,6 +389,7 @@ export const participants: Participant[] = [
       { title: VOD_MOMENTS.BOX, url: 'https://www.twitch.tv/videos/2636749986?t=06h12m26s' },
       { title: VOD_MOMENTS.STARTER, url: 'https://www.twitch.tv/videos/2637705077?t=00h46m18s' },
       { title: VOD_MOMENTS.SHINY, url: 'https://www.twitch.tv/th3antonio/clip/LittleTardyOpossumTakeNRG-rjZ6VGkmg9e9x4En?filter=clips&range=24hr&sort=time' },
+      { title: VOD_MOMENTS.SHINY2, url: 'https://www.twitch.tv/th3antonio/clip/InspiringAnimatedGarlicDogFace-B9_z3ra__qZCJY3W' },
     ] 
   },
   { 
