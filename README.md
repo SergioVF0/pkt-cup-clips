@@ -18,3 +18,7 @@ Este repositorio no es solo código; es un producto real que ha servido a una co
 - **+10,000 Visitas**
 - Optimización de flujo para la publicación de contenido competitivo.
 - Administración de clips por parte de los moderadores de los canales.
+
+PRODUCTO EN PRODUCCIÓN:
+
+[Pokemon twitch cup clips](https://pkm-tc-clips.com/)
